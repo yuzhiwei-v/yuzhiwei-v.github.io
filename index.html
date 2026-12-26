@@ -10,7 +10,7 @@
     <meta name="theme-color" content="#0b0612" />
     <link rel="canonical" href="https://yuzhiwei-v.github.io/" />
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%230b0612'/%3E%3Ccircle cx='32' cy='32' r='18' fill='none' stroke='%23ad7bff' stroke-width='4'/%3E%3Ccircle cx='32' cy='32' r='7' fill='%2382f6dc'/%3E%3C/svg%3E" />
-    <link rel="stylesheet" href="./styles.css" />
+    <link rel="stylesheet" href="./styles.css?v=project-gallery" />
     <script src="./gallery.js" defer></script>
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://yuzhiwei-v.github.io/" />
@@ -167,51 +167,38 @@
           </nav>
 
           <div class="works-grid">
-            <article class="work-card work-card--clustered">
-              <div
-                class="work-media work-gallery"
-                data-gallery
-                role="region"
-                aria-roledescription="carousel"
-                aria-label="Lifelong Agents research visuals"
-              >
+            <article class="work-card work-card--clustered" id="lifelong-agents">
+              <div class="work-media work-gallery" data-gallery role="region"
+                   aria-roledescription="carousel" aria-label="Lifelong Agents research visuals">
                 <div class="work-gallery-track" aria-live="polite">
-                  <figure class="work-slide" id="switch-slide-1">
-                    <img
-                      class="demo-image"
-                      src="./assets/images/work-switch.png"
-                      alt="SWITCH benchmark spanning interface understanding, action reasoning, verification, and recovery"
-                      loading="lazy"
-                    />
+                  <figure class="work-slide" id="hepta-slide">
+                    <a href="https://intelligent-interaction.github.io/HEPTA/" target="_blank" rel="noreferrer" aria-label="Visit the HEPTA project">
+                      <img class="demo-image" src="./assets/images/work-hepta.jpg"
+                           alt="A humanoid robot reaches for a drink in the simulated home from HEPTA’s seven-day benchmark." loading="lazy" />
+                    </a>
                   </figure>
-                  <figure class="work-slide" id="switch-slide-2" hidden>
-                    <img
-                      class="demo-image"
-                      src="./assets/images/work-switch-long-horizon-planning.png"
-                      alt="Robust long-horizon embodied planning through memory, DynamicEnvPlan, and recovery supervision"
-                      loading="lazy"
-                    />
+                  <figure class="work-slide" id="switch-slide" hidden>
+                    <a href="https://huggingface.co/datasets/BAAI-Agents/SWITCH" target="_blank" rel="noreferrer" aria-label="Visit the SWITCH dataset">
+                      <img class="demo-image" src="./assets/images/work-switch-overview.webp"
+                           alt="SWITCH tests eight tasks, from reading physical controls to checking what changed after an action." loading="lazy" />
+                    </a>
+                  </figure>
+                  <figure class="work-slide" id="dynamicenvplan-slide" hidden>
+                    <a href="https://github.com/yuzhiwei-v/DynamicEnvPlan-for-Robust-Long-Horizon-Embodied-Planning" target="_blank" rel="noreferrer" aria-label="Visit the DynamicEnvPlan repository for From Failures to Supervision">
+                      <img class="demo-image" src="./assets/images/work-dynamicenvplan.webp"
+                           alt="DynamicEnvPlan introduces failures during planning and trains a robot to recover from them." loading="lazy" />
+                    </a>
                   </figure>
                 </div>
-                <div class="work-gallery-dots" role="group" aria-label="Choose a Lifelong Agents visual">
-                  <button
-                    class="work-gallery-dot is-active"
-                    type="button"
-                    aria-label="Show Lifelong Agents visual 1 of 2"
-                    aria-controls="switch-slide-1"
-                    aria-current="true"
-                  ></button>
-                  <button
-                    class="work-gallery-dot"
-                    type="button"
-                    aria-label="Show Lifelong Agents visual 2 of 2"
-                    aria-controls="switch-slide-2"
-                  ></button>
+                <div class="work-gallery-dots" role="group" aria-label="Choose a project visual">
+                  <button class="work-gallery-dot is-active" type="button" aria-controls="hepta-slide" aria-current="true">HEPTA</button>
+                  <button class="work-gallery-dot" type="button" aria-controls="switch-slide">SWITCH</button>
+                  <button class="work-gallery-dot" type="button" aria-controls="dynamicenvplan-slide">DynamicEnvPlan</button>
                 </div>
               </div>
               <div class="work-content">
                 <p class="work-meta">Research theme 01</p>
-                <h3 id="lifelong-agents">Lifelong Agents</h3>
+                <h3>Lifelong Agents</h3>
                 <p class="work-phase">Long-horizon planning · Benchmarks · Recovery</p>
                 <p class="work-description">
                   We study how agents remember commitments, verify the effects of their actions, and learn from
@@ -249,7 +236,7 @@
                       <h4 id="dynamicenvplan-title">From Failures to Supervision</h4>
                       <span class="work-publication-status">Under review</span>
                     </div>
-                    <p>A closed-loop planning system that learns robust recovery from dynamic execution failures.</p>
+                    <p>DynamicEnvPlan learns how to recover when the environment changes or an action fails during a long task.</p>
                     <div class="work-cluster-links">
                       <a href="https://arxiv.org/pdf/2608.00613" target="_blank" rel="noreferrer">Paper <span aria-hidden="true">↗</span></a>
                       <a href="https://github.com/yuzhiwei-v/DynamicEnvPlan-for-Robust-Long-Horizon-Embodied-Planning" target="_blank" rel="noreferrer">Project <span aria-hidden="true">↗</span></a>
@@ -259,8 +246,8 @@
               </div>
             </article>
 
-            <article class="work-card work-card--clustered">
-              <div class="work-media work-gallery work-gallery--world" data-gallery role="region"
+            <article class="work-card work-card--clustered" id="world-models-memory">
+              <div class="work-media work-gallery" data-gallery role="region"
                    aria-roledescription="carousel" aria-label="World Models and Memory research visuals">
                 <div class="work-gallery-track" aria-live="polite">
                   <figure class="work-slide" id="a2-jepa-slide">
@@ -290,7 +277,7 @@
               </div>
               <div class="work-content">
                 <p class="work-meta">Research theme 02</p>
-                <h3 id="world-models-memory">World Models &amp; Memory</h3>
+                <h3>World Models &amp; Memory</h3>
                 <p class="work-phase">Action dynamics · Causal planning · Task memory</p>
                 <p class="work-description">
                   Before a robot acts, what needs to be true? What will change when it acts?
@@ -340,29 +327,38 @@
               </div>
             </article>
 
-            <article class="work-card work-card--clustered">
-              <div class="work-media work-gallery work-gallery--symbiosis" data-gallery role="region" aria-roledescription="carousel" aria-label="Human–AI Symbiosis research visuals">
+            <article class="work-card work-card--clustered" id="human-ai-symbiosis">
+              <div class="work-media work-gallery" data-gallery role="region"
+                   aria-roledescription="carousel" aria-label="Human–AI Symbiosis research visuals">
                 <div class="work-gallery-track" aria-live="polite">
-                  <figure class="work-slide" id="symbiosis-slide-1">
-                    <img
-                      class="demo-image"
-                      src="./assets/images/work-human-robot-co-evolution.png"
-                      alt="Human–robot co-evolution: EEG, EMG, tactile and pose signals guide embodied learning and continuous adaptation"
-                      loading="lazy"
-                    />
+                  <figure class="work-slide" id="humancoin-slide">
+                    <a href="https://flagopen.github.io/HumanCOIN/" target="_blank" rel="noreferrer" aria-label="Visit the HumanCOIN project">
+                      <img class="demo-image" src="./assets/images/work-humancoin.jpg"
+                           alt="HumanCOIN cover showing first-person views of everyday manipulation tasks." loading="lazy" />
+                    </a>
                   </figure>
-                  <figure class="work-slide" id="symbiosis-slide-2" hidden>
-                    <img class="demo-image" src="./assets/images/work-machine-humor.png" alt="Machine humor under Human–AI Symbiosis: pun, metaphor, irony and homophonic rewriting through human creativity and AI augmentation" loading="lazy" />
+                  <figure class="work-slide" id="neuroembody-slide" hidden>
+                    <a href="https://github.com/jcx0110/NeuroEmbody_data_collecting" target="_blank" rel="noreferrer" aria-label="Visit the NeuroEmbody data collection repository">
+                      <img class="demo-image" src="./assets/images/work-neuroembody.png"
+                           alt="Front camera view of a robot arm, colored scoops and trays in the NeuroEmbody data collection setup." loading="lazy" />
+                    </a>
+                  </figure>
+                  <figure class="work-slide" id="machine-humor-slide" hidden>
+                    <a href="https://aclanthology.org/2020.emnlp-main.229/" target="_blank" rel="noreferrer" aria-label="Visit the EMNLP paper on homophonic pun generation, Figure 2">
+                      <img class="demo-image" src="./assets/images/work-machine-humor-paper.png"
+                           alt="The model turns “out of tune” into “the whistling fisherman was always out of tuna” by pairing similar sounds with a fishing context." loading="lazy" />
+                    </a>
                   </figure>
                 </div>
-                <div class="work-gallery-dots" role="group" aria-label="Choose a Human–AI Symbiosis visual">
-                  <button class="work-gallery-dot is-active" type="button" aria-label="Show Human–Robot Co-Evolution" aria-controls="symbiosis-slide-1" aria-current="true"></button>
-                  <button class="work-gallery-dot" type="button" aria-label="Show Machine Humor" aria-controls="symbiosis-slide-2"></button>
+                <div class="work-gallery-dots" role="group" aria-label="Choose a project visual">
+                  <button class="work-gallery-dot is-active" type="button" aria-controls="humancoin-slide" aria-current="true">HumanCOIN</button>
+                  <button class="work-gallery-dot" type="button" aria-controls="neuroembody-slide">NeuroEmbody</button>
+                  <button class="work-gallery-dot" type="button" aria-controls="machine-humor-slide">Machine Humor</button>
                 </div>
               </div>
               <div class="work-content">
                 <p class="work-meta">Research theme 03</p>
-                <h3 id="human-ai-symbiosis">Human–AI Symbiosis</h3>
+                <h3>Human–AI Symbiosis</h3>
                 <p class="work-phase">Human signals · Machine humor · Human-centered interaction</p>
                 <p class="work-description">
                   A glance can reveal where a hand will reach. A pun can hint at two meanings at once. We study
