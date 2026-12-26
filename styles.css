@@ -695,6 +695,26 @@ h1 em {
   text-transform: uppercase;
 }
 
+.research-loop-strip a {
+  display: block;
+  text-decoration: none;
+}
+
+.research-loop-strip a::after {
+  content: " ↓";
+  color: var(--mint);
+}
+
+.research-loop-strip a:hover,
+.research-loop-strip a:focus-visible {
+  color: var(--mint);
+}
+
+.work-content h3[id],
+.work-cluster-item[id] {
+  scroll-margin-top: 32px;
+}
+
 .research-loop-strip span + span {
   padding-left: 14px;
   border-left: 1px solid rgba(222, 199, 255, 0.16);

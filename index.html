@@ -160,11 +160,11 @@
 
       <section class="section" id="work">
         <div class="shell">
-          <div class="research-loop-strip" aria-label="Research themes">
-            <span>01 · Lifelong Agents</span>
-            <span>02 · World Models &amp; Memory</span>
-            <span>03 · Human–AI Symbiosis</span>
-          </div>
+          <nav class="research-loop-strip" aria-label="Research themes">
+            <span><a href="#lifelong-agents">01 · Lifelong Agents</a></span>
+            <span><a href="#world-models-memory">02 · World Models &amp; Memory</a></span>
+            <span><a href="#human-ai-symbiosis">03 · Human–AI Symbiosis</a></span>
+          </nav>
 
           <div class="works-grid">
             <article class="work-card work-card--clustered">
@@ -211,15 +211,26 @@
               </div>
               <div class="work-content">
                 <p class="work-meta">Research theme 01</p>
-                <h3>Lifelong Agents</h3>
-                <p class="work-phase">Benchmark · Closed-loop systems · Recovery</p>
+                <h3 id="lifelong-agents">Lifelong Agents</h3>
+                <p class="work-phase">Long-horizon planning · Benchmarks · Recovery</p>
                 <p class="work-description">
-                  Long-horizon interaction requires more than completing a prescribed sequence. We study how agents
-                  perceive changing state, verify consequences, recover from failure, and turn execution experience into
-                  supervision—from diagnostic benchmarks to systems that can improve over time.
+                  We study how agents remember commitments, verify the effects of their actions, and learn from
+                  failures as their surroundings change.
                 </p>
 
                 <div class="work-cluster-list">
+                  <section class="work-cluster-item" id="hepta" aria-labelledby="hepta-title">
+                    <div class="work-cluster-head">
+                      <h4 id="hepta-title">HEPTA</h4>
+                    </div>
+                    <p>Can a robot keep a promise it made on Monday? HEPTA tests memory and planning over seven
+                      days in a simulated home, with no resets between days.</p>
+                    <div class="work-cluster-links">
+                      <a href="https://intelligent-interaction.github.io/HEPTA/" target="_blank" rel="noreferrer">Project <span aria-hidden="true">↗</span></a>
+                      <a href="https://intelligent-interaction.github.io/HEPTA/#week" target="_blank" rel="noreferrer">Week 01 <span aria-hidden="true">↗</span></a>
+                    </div>
+                  </section>
+
                   <section class="work-cluster-item" aria-labelledby="switch-title">
                     <div class="work-cluster-head">
                       <h4 id="switch-title">SWITCH</h4>
@@ -263,7 +274,7 @@
               </div>
               <div class="work-content">
                 <p class="work-meta">Research theme 02</p>
-                <h3>World Models &amp; Memory</h3>
+                <h3 id="world-models-memory">World Models &amp; Memory</h3>
                 <p class="work-phase">World state · Structured knowledge · Long-term memory</p>
                 <p class="work-description">
                   Intelligent systems need representations that preserve what has changed, explain why it changed, and
@@ -345,16 +356,28 @@
               </div>
               <div class="work-content">
                 <p class="work-meta">Research theme 03</p>
-                <h3>Human–AI Symbiosis</h3>
+                <h3 id="human-ai-symbiosis">Human–AI Symbiosis</h3>
                 <p class="work-phase">Human signals · Machine humor · Human-centered interaction</p>
                 <p class="work-description">
-                  Human–AI symbiosis connects how machines act with how they communicate. We explore human signals
-                  that guide embodied behavior, alongside humor and creative language that make digital interaction
-                  more expressive and engaging. Together, these directions bring human intent, experience, and
-                  interpretation into the design of intelligent systems.
+                  A glance can reveal where a hand will reach. A pun can hint at two meanings at once. We study
+                  how AI can interpret these cues in physical interaction and language.
                 </p>
 
                 <div class="work-cluster-list">
+                  <section class="work-cluster-item" id="humancoin" aria-labelledby="humancoin-title">
+                    <div class="work-cluster-head">
+                      <h4 id="humancoin-title">HumanCOIN</h4>
+                    </div>
+                    <p>What happens before a hand moves? This 12,500-hour first-person dataset pairs manipulation
+                      videos with gaze, muscle activity (sEMG), and brain signals (EEG) across three recording tiers.</p>
+                    <div class="work-cluster-links">
+                      <a href="https://arxiv.org/abs/2611.26434" target="_blank" rel="noreferrer">Paper <span aria-hidden="true">↗</span></a>
+                      <a href="https://flagopen.github.io/HumanCOIN/" target="_blank" rel="noreferrer">Project <span aria-hidden="true">↗</span></a>
+                      <a href="https://flagopen.github.io/HumanCOIN-DataManager/" target="_blank" rel="noreferrer">Data <span aria-hidden="true">↗</span></a>
+                      <a href="https://github.com/FlagOpen/HumanCOIN" target="_blank" rel="noreferrer">Code <span aria-hidden="true">↗</span></a>
+                    </div>
+                  </section>
+
                   <section class="work-cluster-item" aria-labelledby="neuroembody-title">
                     <div class="work-cluster-head">
                       <h4 id="neuroembody-title">NeuroEmbody</h4>
