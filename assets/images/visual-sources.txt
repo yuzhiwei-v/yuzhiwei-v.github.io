@@ -1,0 +1,41 @@
+Lifelong Agents
+
+work-hepta.jpg
+  Frame from https://intelligent-interaction.github.io/HEPTA/media/home.mp4
+work-switch-overview.webp
+  https://huggingface.co/datasets/BAAI-Agents/SWITCH/blob/main/SWITCH_overview.png
+work-dynamicenvplan.webp
+  https://github.com/yuzhiwei-v/DynamicEnvPlan-for-Robust-Long-Horizon-Embodied-Planning/blob/main/docs/assets/method.png
+
+Human–AI Symbiosis
+
+work-humancoin.jpg
+  https://flagopen.github.io/HumanCOIN/og-cover.jpg
+work-machine-humor-paper.png
+  Figure 2 in Yu, Zang and Wan (EMNLP 2020), Homophonic Pun Generation with Lexically Constrained Rewriting
+  https://aclanthology.org/2020.emnlp-main.229/
+work-neuroembody.png
+  https://github.com/jcx0110/NeuroEmbody_data_collecting/blob/02ab31e2f15a6539a6812e234425b1a0c71bd39c/data_collecting/devices/standard_front.png
+  The following license applies to work-neuroembody.png only.
+
+MIT License
+
+Copyright (c) 2025 jcx0110
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
