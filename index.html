@@ -260,74 +260,80 @@
             </article>
 
             <article class="work-card work-card--clustered">
-              <div class="work-media work-gallery">
-                <div class="work-gallery-track">
-                  <figure class="work-slide" id="memory-slide-1">
-                    <img
-                      class="demo-image"
-                      src="./assets/images/work-memory.png"
-                      alt="Memory for long-horizon embodied interaction across causal knowledge graphs, benchmarks, and models"
-                      loading="lazy"
-                    />
+              <div class="work-media work-gallery work-gallery--world" data-gallery role="region"
+                   aria-roledescription="carousel" aria-label="World Models and Memory research visuals">
+                <div class="work-gallery-track" aria-live="polite">
+                  <figure class="work-slide" id="a2-jepa-slide">
+                    <a href="https://jinnnn.dev/a2-jepa/" target="_blank" rel="noreferrer" aria-label="Visit the A²-JEPA project">
+                      <img class="demo-image" src="./assets/images/work-a2-jepa.jpg"
+                           alt="A²-JEPA raises planning success on shifted goals from 23.9% to 71.9% across seven Meta-World tasks." loading="lazy" />
+                    </a>
                   </figure>
+                  <figure class="work-slide" id="causground-slide" hidden>
+                    <a href="https://causground.github.io/" target="_blank" rel="noreferrer" aria-label="Visit the CausGround project">
+                      <img class="demo-image" src="./assets/images/work-causground.jpg"
+                           alt="CausGround planning example with a robot moving bread from a microwave to a plate." loading="lazy" />
+                    </a>
+                  </figure>
+                  <figure class="work-slide" id="most-slide" hidden>
+                    <a href="https://most-vla.github.io/" target="_blank" rel="noreferrer" aria-label="Visit the MOST project">
+                      <img class="demo-image" src="./assets/images/work-most.png"
+                           alt="MOST tracks object states and task progress during long-horizon manipulation in simulation and on real robots." loading="lazy" />
+                    </a>
+                  </figure>
+                </div>
+                <div class="work-gallery-dots" role="group" aria-label="Choose a project visual">
+                  <button class="work-gallery-dot is-active" type="button" aria-controls="a2-jepa-slide" aria-current="true">A²-JEPA</button>
+                  <button class="work-gallery-dot" type="button" aria-controls="causground-slide">CausGround</button>
+                  <button class="work-gallery-dot" type="button" aria-controls="most-slide">MOST</button>
                 </div>
               </div>
               <div class="work-content">
                 <p class="work-meta">Research theme 02</p>
                 <h3 id="world-models-memory">World Models &amp; Memory</h3>
-                <p class="work-phase">World state · Structured knowledge · Long-term memory</p>
+                <p class="work-phase">Action dynamics · Causal planning · Task memory</p>
                 <p class="work-description">
-                  Intelligent systems need representations that preserve what has changed, explain why it changed, and
-                  retrieve the knowledge that matters now. This theme connects semantically rich world models, memory
-                  roles, and retrieval-augmented reasoning across physical and digital environments.
+                  Before a robot acts, what needs to be true? What will change when it acts?
+                  And which changes should it remember for the next step?
                 </p>
 
                 <div class="work-cluster-list">
-                  <section class="work-cluster-item" aria-labelledby="world-model-title">
+                  <section class="work-cluster-item" id="a2-jepa" aria-labelledby="a2-jepa-title">
                     <div class="work-cluster-head">
-                      <h4 id="world-model-title">Semantically Rich World Models</h4>
-                      <span class="work-publication-status">Under review · ICLR 2027</span>
+                      <h4 id="a2-jepa-title">A²-JEPA</h4>
                     </div>
-                    <p>World representations that expose meaningful state and interaction structure for physical planning.</p>
+                    <p>By varying expert actions and learning to infer them from state changes, A²-JEPA helps a world model predict what different actions would do from the same starting point.</p>
                     <div class="work-cluster-links">
-                      <a href="https://arxiv.org/pdf/2608.22294" target="_blank" rel="noreferrer">Paper <span aria-hidden="true">↗</span></a>
-                      <a href="https://calebcheng819.github.io/SR-WM-Project-Page/" target="_blank" rel="noreferrer">Project <span aria-hidden="true">↗</span></a>
+                      <a href="https://arxiv.org/abs/2612.28528" target="_blank" rel="noreferrer" title="A²-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models">Paper <span aria-hidden="true">↗</span></a>
+                      <a href="https://jinnnn.dev/a2-jepa/" target="_blank" rel="noreferrer">Project <span aria-hidden="true">↗</span></a>
+                      <a href="https://github.com/lijin686686/a2-jepa" target="_blank" rel="noreferrer">Code <span aria-hidden="true">↗</span></a>
+                      <a href="https://huggingface.co/lj24/a2-jepa" target="_blank" rel="noreferrer">Weights <span aria-hidden="true">↗</span></a>
                     </div>
                   </section>
 
-                  <section class="work-cluster-item" aria-labelledby="memory-roles-title">
+                  <section class="work-cluster-item" id="causground" aria-labelledby="causground-title">
                     <div class="work-cluster-head">
-                      <h4 id="memory-roles-title">Memory Makes the Difference</h4>
-                      <span class="work-publication-status">EMNLP 2026 · GLM Workshop</span>
+                      <h4 id="causground-title">CausGround</h4>
                     </div>
-                    <p>Evaluating how distinct memory roles shape behavior, accuracy, and personalization in agents.</p>
+                    <p>CausGround builds causal graphs from interactions so agents can reason backward from a goal to its prerequisites and forward from an action to its effects.</p>
                     <div class="work-cluster-links">
-                      <a href="https://arxiv.org/pdf/2606.25361" target="_blank" rel="noreferrer">Paper <span aria-hidden="true">↗</span></a>
-                      <a href="https://github.com/audreycs/MemoryEffect" target="_blank" rel="noreferrer">Project <span aria-hidden="true">↗</span></a>
+                      <a href="https://arxiv.org/abs/2610.29702" target="_blank" rel="noreferrer" title="CausGround: Causal Interaction Grounding for Adaptive Embodied Planning">Paper <span aria-hidden="true">↗</span></a>
+                      <a href="https://causground.github.io/" target="_blank" rel="noreferrer">Project <span aria-hidden="true">↗</span></a>
+                      <a href="https://github.com/Intelligent-Interaction/CausGround" target="_blank" rel="noreferrer">Code <span aria-hidden="true">↗</span></a>
+                      <a href="https://huggingface.co/datasets/YijunShen/CausGround" target="_blank" rel="noreferrer">Data <span aria-hidden="true">↗</span></a>
                     </div>
                   </section>
 
-                  <section class="work-cluster-item" aria-labelledby="tiara-title">
+                  <section class="work-cluster-item" id="most" aria-labelledby="most-title">
                     <div class="work-cluster-head">
-                      <h4 id="tiara-title">TIARA</h4>
-                      <span class="work-publication-status">EMNLP 2022</span>
+                      <h4 id="most-title">MOST</h4>
                     </div>
-                    <p>Multi-grained retrieval for robust reasoning and generalization over large knowledge bases.</p>
+                    <p>MOST helps a robot remember which objects have changed and which steps it has finished, even when those objects leave the camera’s view.</p>
                     <div class="work-cluster-links">
-                      <a href="https://aclanthology.org/2022.emnlp-main.555/" target="_blank" rel="noreferrer">Paper <span aria-hidden="true">↗</span></a>
-                      <a href="https://github.com/microsoft/KC/tree/main/papers/TIARA" target="_blank" rel="noreferrer">Project <span aria-hidden="true">↗</span></a>
-                    </div>
-                  </section>
-
-                  <section class="work-cluster-item" aria-labelledby="retrack-title">
-                    <div class="work-cluster-head">
-                      <h4 id="retrack-title">ReTraCk</h4>
-                      <span class="work-publication-status">ACL-IJCNLP 2021 · Demo</span>
-                    </div>
-                    <p>A modular retriever–transducer–checker framework for efficient knowledge-base reasoning.</p>
-                    <div class="work-cluster-links">
-                      <a href="https://aclanthology.org/2021.acl-demo.39/" target="_blank" rel="noreferrer">Paper <span aria-hidden="true">↗</span></a>
-                      <a href="https://github.com/microsoft/KC/tree/main/papers/ReTraCk" target="_blank" rel="noreferrer">Project <span aria-hidden="true">↗</span></a>
+                      <a href="https://arxiv.org/abs/2611.00734" target="_blank" rel="noreferrer" title="MOST: Memory of Object States and Task Progress for Long-Horizon Mobile Manipulation">Paper <span aria-hidden="true">↗</span></a>
+                      <a href="https://most-vla.github.io/" target="_blank" rel="noreferrer">Project <span aria-hidden="true">↗</span></a>
+                      <a href="https://github.com/Intelligent-Interaction/MOST-vla" target="_blank" rel="noreferrer">Code <span aria-hidden="true">↗</span></a>
+                      <a href="https://huggingface.co/datasets/diqihe666/robocasa_long" target="_blank" rel="noreferrer">Data <span aria-hidden="true">↗</span></a>
                     </div>
                   </section>
                 </div>
